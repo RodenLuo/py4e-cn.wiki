@@ -8,3 +8,7 @@ evaluate=求值
 
 expression=表达式
 
+floating-point=浮点数
+
+mnemonic=助记法
+
