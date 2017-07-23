@@ -12,3 +12,8 @@ floating-point=浮点数
 
 mnemonic=助记法
 
+modulus operator=模运算
+
+rules of precedence=运算优先级
+
+variable=变量
